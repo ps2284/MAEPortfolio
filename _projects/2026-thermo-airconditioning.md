@@ -5,7 +5,6 @@ description: This project asked me to redesign an air conditioning system to wor
 technologies:
 featured: true   # change to true to always show this project on your home page
 image: /assets/images/function-graph.png
-imagealt: Line plot titled "Analysis of Standard Functions" showing sin(x), cos(x) and 0.1*tan(x) for x from 0 to 10
 ---
 
 As part of a class project, we were asked to redesign an automobile air conditioning system to use R-1234yf instead of the previously used R-134a. We had to design it in a way that it still provides the same evaporator cooling capacity of 6.5kW at the same evaporator temperature temperature of 5°C and at the same condeser temperature of 50°C. 
@@ -25,18 +24,35 @@ This is how I solved the problem:
 Part A: Determining operating pressures
 | Quantity | Value |
 |---|---|
-| P1 = P_sat(5°C ) | 3.731 |
-| P2 = P_sat(50°C) | 13.023 |
-| Pressure Ratio r_p = P2/P1 | 3.49 |
+| P<sub>1</sub> = P<sub>sat</sub>(5°C ) | 3.731 |
+| P<sub>2</sub> = P<sub>sat</sub>(50°C) | 13.023 |
+| Pressure Ratio r<sub>p</sub> = P2/P1 | 3.49 |
 
 Compared to the pressure ratio of R-134a of 3.64, the pressure ratio of R-1234yf is 4% lower.
 
 Part B: Determining the 4 Thermodynamic States
-| State | Pressure | Temperature/Phase | Enthalpy | Entropy (if applicable) |
-|---|---|---|---|---|
-| 1 | 3.731 | 5°C | 366.52 | 1.5987 | 0.048235 |
-| 2s | 13.023 | Two Phase | 388.58 | 1.5987 | - |
-| 2 | 13.023 |
+| State | P (bar abs) | T or phase | h (kJ/kg) | s (kJ/kg·K) | v (m³/kg) |
+|---|---|---|---|---|---|
+| 1 | 3.731 | 5 °C | 366.52 | 1.5987 | 0.048235 |
+| 2s | 13.023 | saturated, x = 0.972 | 388.58 | 1.5987 | – |
+| 2 | 13.023 | superheated | 395.93 | 1.62 | – |
+| 3 | 13.023 | 50 °C | 269.85 | 1.2312 | – |
+| 4 | 3.731 | saturated, x = 0.396 | 269.85 | – | – |
+
+
+Interpolations:
+
+In State 2s, s<sub>2s</sub> = s<sub>1</sub> = 1.5987, since isentropic. 
+
+s<sub>2s</sub> is less than s<sub>g</sub> at 13.023 bar, therefore it is in 2 phase/saturated. 
+
+x<sub>2s</sub> = s<sub>2s</sub> - s<sub>f</sub>//s<sub>fg</sub> = 1.5987-1.2313/0.378 = 0.972
+
+h<sub>2s</sub> = h<sub>f</sub> + x<sub>2s</2s>h<sub>fg</sub> = 269.85 + 0.972(122.13) = 388.58 kJ/kg
+
+η = h<sub>2s</sub>-h<sub>1</sub>/h<sub>2</sub>-h<sub>1</sub>
+
+h<sub>2</sub> = h<sub>1</sub>+(h<sub>2s</sub>-h<sub>1</sub>/η) = 395.3 kJ/kg
 
 
 

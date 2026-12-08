@@ -23,20 +23,20 @@ Some assumptions we were asked to make were:
 This is how I solved the problem:
 
 Part A: Determining operating pressures
-|Quantity|Value|
+| Quantity | Value |
 |---|---|
-|P1 = P_sat(5°C )|3.731|
-|P2 = P_sat(50°C)|13.023|
-|Pressure Ratio r_p = P2/P1| 3.49|
+| P1 = P_sat(5°C ) | 3.731 |
+| P2 = P_sat(50°C) | 13.023 |
+| Pressure Ratio r_p = P2/P1 | 3.49 |
 
 Compared to the pressure ratio of R-134a of 3.64, the pressure ratio of R-1234yf is 4% lower.
 
 Part B: Determining the 4 Thermodynamic States
-|State|Pressure|Temperature/Phase|Enthalpy|Entropy (if applicable)|
+| State | Pressure | Temperature/Phase | Enthalpy | Entropy (if applicable) |
 |---|---|---|---|---|
-|1| 3.731|5°C|366.52|1.5987|0.048235|
-|2s|13.023|Two Phase|388.58|1.5987|-|
-|2|13.023|
+| 1 | 3.731 | 5°C | 366.52 | 1.5987 | 0.048235 |
+| 2s | 13.023 | Two Phase | 388.58 | 1.5987 | - |
+| 2 | 13.023 |
 
 
 

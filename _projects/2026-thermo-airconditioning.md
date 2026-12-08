@@ -97,4 +97,15 @@ Q<sub>c</sub> = Q<sub>e</sub> + W<sub>e</sub> = 8.48kW
 
 e. Compressor-inlet-volume-flow: 
 
-V<sub>1</sub> = mv<sub>1</sub> = 0.06724(0.048235) = 0.003244 m^3/s
+V<sub>1</sub> = mv<sub>1</sub> = 0.06724(0.048235) = 0.003244 m^3/s * 3600 = 11.68 m^3/h
+
+Performance Comparison
+
+| Quantity | R-134a | R-1234yf | Change |
+| Refrigeration Effect | 129.9 | 96.67 | 
+| Refrigeration Mass Flow Rate | 0.05031 | 0.06724 |
+| Compressor power | 1.79 | 1.98 | |
+| Cooling COP | 3.63 | 3.29 | |
+| Condenser Heat Rejection | 8.29 | 8.48 |  |
+| Compressor inlet volumetric flow rate | 10.19 | 11.68 |  |
+

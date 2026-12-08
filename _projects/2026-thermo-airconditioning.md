@@ -28,7 +28,7 @@ Some assumptions we were asked to make were:
 
 This is how I solved the problem:
 
-Part A: Determining operating pressures
+**Part A: Determining operating pressures**
 
 | Quantity | Value |
 |---|---|
@@ -39,7 +39,7 @@ Part A: Determining operating pressures
 
 Compared to the pressure ratio of R-134a of 3.64, the pressure ratio of R-1234yf is 4% lower.
 
-Part B: Determining the 4 Thermodynamic States
+**Part B: Determining the 4 Thermodynamic States**
 
 | State | P (bar abs) | T or phase | h (kJ/kg) | s (kJ/kg·K) | v (m³/kg) |
 |---|---|---|---|---|---|
@@ -78,7 +78,7 @@ Interpolating between 50°C and 55°C:
 s<sub>2</sub> = 1.609 + 0.628(1.629-1.609) = 1.6215 kJ/kgK
 
 
-Part C: System Performance
+**Part C: System Performance**
 
 a. Mass Flow:
 
@@ -102,7 +102,7 @@ e. Compressor-inlet-volume-flow:
 
 V<sub>1</sub> = mv<sub>1</sub> = 0.06724(0.048235) = 0.003244 m^3/s * 3600 = 11.68 m^3/h
 
-Performance Comparison
+**Performance Comparison**
 
 | Quantity | R-134a | R-1234yf | Change |
 | Refrigeration Effect | 129.9 | 96.67 | -25.2% |

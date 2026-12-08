@@ -11,19 +11,19 @@ As part of a class project, we were asked to redesign an automobile air conditio
 
 Some assumptions we were asked to make were:
 
-• Steady-state operation
+    • Steady-state operation
 
-• Negligible pressure losses in the evaporator, condenser, and connecting lines.
+    • Negligible pressure losses in the evaporator, condenser, and connecting lines.
 
-• Saturated vapor enters the compressor (zero suction superheat).
+    • Saturated vapor enters the compressor (zero suction superheat).
 
-• Saturated liquid leaves the condenser (zero liquid subcooling).
+    • Saturated liquid leaves the condenser (zero liquid subcooling).
 
-• The expansion valve is isenthalpic: h4 = h3.
+    • The expansion valve is isenthalpic: h4 = h3.
 
-• Compressor isentropic efficiency is 75% for both refrigerants.
+    • Compressor isentropic efficiency is 75% for both refrigerants.
 
-• Changes in kinetic and potential energy are negligible
+    • Changes in kinetic and potential energy are negligible
 
 
 This is how I solved the problem:
@@ -77,4 +77,24 @@ s<sub>2</sub> = 1.609 + 0.628(1.629-1.609) = 1.6215 kJ/kgK
 
 Part C: System Performance
 
-a. 
+a. Mass Flow:
+
+q<sub>e</sub> = h<sub>1</sub>-h<sub>4</sub> = 366.52 - 269.85 = 96.67 kJ/kg
+
+Mass flow rate = Q/q<sub>e</sub> = 6.5/96.67 = 0.06724 kg/s
+
+b. Compressor Power:
+
+W = 0.06724(395.3-366.52) = 1.98kW
+
+c. COP:
+
+Q/W = 6.5/1.98 = 3.29
+
+d. Condenser heat rejection:
+
+Q<sub>c</sub> = Q<sub>e</sub> + W<sub>e</sub> = 8.48kW
+
+e. Compressor-inlet-volume-flow: 
+
+V<sub>1</sub> = mv<sub>1</sub> = 0.06724(0.048235) = 0.003244 m^3/s

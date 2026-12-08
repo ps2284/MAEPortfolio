@@ -80,25 +80,25 @@ s<sub>2</sub> = 1.609 + 0.628(1.629-1.609) = 1.6215 kJ/kgK
 
 **Part C: System Performance**
 
-a. Mass Flow:
+  a. Mass Flow:
 
 q<sub>e</sub> = h<sub>1</sub>-h<sub>4</sub> = 366.52 - 269.85 = 96.67 kJ/kg
 
 Mass flow rate = Q/q<sub>e</sub> = 6.5/96.67 = 0.06724 kg/s
 
-b. Compressor Power:
+  b. Compressor Power:
 
 W = 0.06724(395.3-366.52) = 1.98kW
 
-c. COP:
+  c. COP:
 
 Q/W = 6.5/1.98 = 3.29
 
-d. Condenser heat rejection:
+  d. Condenser heat rejection:
 
 Q<sub>c</sub> = Q<sub>e</sub> + W<sub>e</sub> = 8.48kW
 
-e. Compressor-inlet-volume-flow: 
+  e. Compressor-inlet-volume-flow: 
 
 V<sub>1</sub> = mv<sub>1</sub> = 0.06724(0.048235) = 0.003244 m^3/s * 3600 = 11.68 m^3/h
 
@@ -112,5 +112,6 @@ V<sub>1</sub> = mv<sub>1</sub> = 0.06724(0.048235) = 0.003244 m^3/s * 3600 = 11.
 | Condenser Heat Rejection | 8.29 | 8.48 | +2.3% |
 | Compressor inlet volumetric flow rate | 10.19 | 11.68 | +14.6% |
 
+Discussion:
 
-
+Since the refrigeration effect of R-1234yf is 25% lower, the mass flow rate of R-1234yf must increase by 33.7% so that it can still deliver 6.50 kW. Since more refrigerant is now flowing through the compressor, the volumetric flow rate must also increase, which it does, by 14.6%. The specific volume also decreases since the mass flow rate has increased.This means the compressor needs about 14.6% more displacement to deliver the same cooling. The compressor power rises by about 10.5% and the COP falls from 3.63 to 3.29, so the compressor's motor or drive must supply more power. The condenser must also reject slightly more heat, from 8.29 kW to 8.48 kW. At the expansion valve, the quality entering the evaporator rises from 0.329 to 0.396, so more of the flow is vapor before it reaches the evaporator. 

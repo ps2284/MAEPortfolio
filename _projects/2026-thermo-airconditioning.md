@@ -48,12 +48,11 @@ s<sub>2s</sub> is less than s<sub>g</sub> at 13.023 bar, therefore it is in 2 ph
 
 x<sub>2s</sub> = s<sub>2s</sub> - s<sub>f</sub>//s<sub>fg</sub> = 1.5987-1.2313/0.378 = 0.972
 
-h<sub>2s</sub> = h<sub>f</sub> + x<sub>2s</2s>h<sub>fg</sub> = 269.85 + 0.972(122.13) = 388.58 kJ/kg
+h<sub>2s</sub> = h<sub>f</sub> + x<sub>2s</sub>h<sub>fg</sub> = 269.85 + 0.972(122.13) = 388.58 kJ/kg
 
 η = h<sub>2s</sub>-h<sub>1</sub>/h<sub>2</sub>-h<sub>1</sub>
 
 h<sub>2</sub> = h<sub>1</sub>+(h<sub>2s</sub>-h<sub>1</sub>/η) = 395.3 kJ/kg
 
-
-
-
+h<sub>4</sub> = h<sub>3</sub> = 269.85 kJ/kg
+x<sub>4</sub> = h<sub>4</sub> - h<sub>f</sub>/h<sub>fg</sub> = 269.85-206.51/160.01 = 0.396

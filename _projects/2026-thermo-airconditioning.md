@@ -10,12 +10,19 @@ image: /assets/images/fhttps://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRX8
 As part of a class project, we were asked to redesign an automobile air conditioning system to use R-1234yf instead of the previously used R-134a. We had to design it in a way that it still provides the same evaporator cooling capacity of 6.5kW at the same evaporator temperature temperature of 5°C and at the same condeser temperature of 50°C. 
 
 Some assumptions we were asked to make were:
+
 • Steady-state operation
+
 • Negligible pressure losses in the evaporator, condenser, and connecting lines.
+
 • Saturated vapor enters the compressor (zero suction superheat).
+
 • Saturated liquid leaves the condenser (zero liquid subcooling).
+
 • The expansion valve is isenthalpic: h4 = h3.
+
 • Compressor isentropic efficiency is 75% for both refrigerants.
+
 • Changes in kinetic and potential energy are negligible
 
 
@@ -57,4 +64,17 @@ h<sub>2</sub> = h<sub>1</sub>+(h<sub>2s</sub>-h<sub>1</sub>/η) = 395.3 kJ/kg
 h<sub>4</sub> = h<sub>3</sub> = 269.85 kJ/kg
 x<sub>4</sub> = h<sub>4</sub> - h<sub>f</sub>/h<sub>fg</sub> = 269.85-206.51/160.01 = 0.396
 
+Interpolation to find T<sub>2</sub> and s<sub>2</sub>
+
+Interpolating between 50°C and 55°C:
+
+((395.93) - (392))/((398.3)-(392)) = 0.628
+
+50 + 0.628(55-50) = 53.1°C
+
+s<sub>2</sub> = 1.609 + 0.628(1.629-1.609) = 1.6215 kJ/kgK
+
+
 Part C: System Performance
+
+a. 

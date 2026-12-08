@@ -29,20 +29,23 @@ Some assumptions we were asked to make were:
 This is how I solved the problem:
 
 Part A: Determining operating pressures
+
 | Quantity | Value |
 |---|---|
 | P<sub>1</sub> = P<sub>sat</sub>(5°C ) | 3.731 |
 | P<sub>2</sub> = P<sub>sat</sub>(50°C) | 13.023 |
 | Pressure Ratio r<sub>p</sub> = P2/P1 | 3.49 |
 
+
 Compared to the pressure ratio of R-134a of 3.64, the pressure ratio of R-1234yf is 4% lower.
 
 Part B: Determining the 4 Thermodynamic States
+
 | State | P (bar abs) | T or phase | h (kJ/kg) | s (kJ/kg·K) | v (m³/kg) |
 |---|---|---|---|---|---|
 | 1 | 3.731 | 5 °C | 366.52 | 1.5987 | 0.048235 |
 | 2s | 13.023 | saturated, x = 0.972 | 388.58 | 1.5987 | – |
-| 2 | 13.023 | superheated | 395.93 | 1.62 | – |
+| 2 | 13.023 | superheated | 395.93 | 1.6215 | – |
 | 3 | 13.023 | 50 °C | 269.85 | 1.2312 | – |
 | 4 | 3.731 | saturated, x = 0.396 | 269.85 | – | – |
 

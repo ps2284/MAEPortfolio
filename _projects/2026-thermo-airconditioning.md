@@ -4,7 +4,7 @@ title: Automobile Air Conditioning System
 description: This project asked me to redesign an air conditioning system to work with R-1234yf instead of R-134a
 technologies:
 featured: true   # change to true to always show this project on your home page
-image: /assets/images/fhttps://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRX8HHMzI5VjDNzxXgL2yF4UJgucYz5LNfzAGJXhhR8FVvAJkPUMApOEcfG&s=10
+image: /assets/images/https://www.coolingpost.com/wp-content/uploads/2024/09/R1234yf.jpg
 ---
 
 As part of a class project, we were asked to redesign an automobile air conditioning system to use R-1234yf instead of the previously used R-134a. We had to design it in a way that it still provides the same evaporator cooling capacity of 6.5kW at the same evaporator temperature temperature of 5°C and at the same condeser temperature of 50°C. 
